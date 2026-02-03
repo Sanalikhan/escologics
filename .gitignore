@@ -1,0 +1,45 @@
+############################
+# Dependencies
+############################
+node_modules/
+
+############################
+# Next.js
+############################
+.next/
+out/
+build/
+
+############################
+# Environment variables
+############################
+.env
+.env.local
+.env.development
+.env.production
+
+############################
+# Logs
+############################
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# VS Code
+############################
+.vscode/
+
+############################
+# Optional backend ignores
+############################
+backend/node_modules/
+backend/dist/
+backend/build/
